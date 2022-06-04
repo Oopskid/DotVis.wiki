@@ -15,3 +15,9 @@
   * Including reflection vs refraction
   * This is a serious constraints problem (exponential)
   * Quantum mechanical probability (heuristic) based simulation is a clear inspiration (noisy)
+* Rays can be cast and queried externally
+  * Not all raytracing applications are graphical (e.g. rain drops)
+  * Casting can be freeform
+  * Enables intermediate steps
+  * Adds algorithmic flexibility
+  * Enables reorganisation and an overall heuristic
