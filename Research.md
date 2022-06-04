@@ -25,3 +25,7 @@
   * Object and intra-object ID
   * Channel masking
   * Property searching
+* Using 3d spatial partitioning of objects
+  * Large objects can be contained in several cells
+  * Partition navigation is concurrency optimized
+  * Inner cell lists are concurrency optimized
