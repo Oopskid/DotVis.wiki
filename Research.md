@@ -21,3 +21,7 @@
   * Enables intermediate steps
   * Adds algorithmic flexibility
   * Enables reorganisation and an overall heuristic
+* Additional information and restrictions are accounted for
+  * Object and intra-object ID
+  * Channel masking
+  * Property searching
