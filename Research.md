@@ -29,3 +29,4 @@
   * Large objects can be contained in several cells
   * Partition navigation is concurrency optimized
   * Inner cell lists are concurrency optimized
+  * Sorting objects by type for parallel optimized bounds calculation
